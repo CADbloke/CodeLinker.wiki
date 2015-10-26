@@ -18,6 +18,6 @@
 - It does **not** write to any source projects, ever. It won't break them.
 - does it work with VB? Yes. [Let me know](https://github.com/CADbloke/CodeLinker/issues) if it doesn't (or [fix it](https://github.com/CADbloke/CodeLinker/pulls) would be even better)
 - refactoring code with `#if` compiler directives can be tricky if you have any projects unloaded - some may get ignored.
- - sometimes ReSharper got cranky when I renamed things, it wanted me to build the Solution before it would play.
+- sometimes ReSharper got cranky when I renamed things, it wanted me to build the Solution before it would play.
 - if you edit a source code file in *any* project it is recycled to, you edit it **everywhere** - they are all linked to the **one** file in the **original** source.
 - Can you Recycle an already recycled Project? Yes. It should work.
