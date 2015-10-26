@@ -1,0 +1,1 @@
+Get your credit card pic retweeted at [https://twitter.com/needadebitcard](https://twitter.com/needadebitcard "DO NOT DO THIS !!") and I will refund you twice the price you paid for this. For further details see the [Extended Refund Policy](http://www.seobook.com/freetards "This is not you, right?").
