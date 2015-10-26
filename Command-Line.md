@@ -63,3 +63,15 @@ Include: PathTo\FileToBeIncluded.cs     <== this is optional
 
 <!-- EndCodeLinker -->
 ````
+ - `new` and `strip` creates this XML placeholder for you.
+ - You may specify multiple `Source:` projects. No wildcards.
+ - I don't check for duplicates of you have multiple `Source`.
+ - If you don't specify a `Source` in the command call it better be in the destination `CSPROJ`.
+ - You may specify multiple `Exclude`: &/or `Include:` items.
+ - File name or path. Wildcards are OK.
+ - `Exclude:` or `Include:` are a simple string wildcard match. `*` & `?` are ok.
+ - `Exclude:` overrides Any `Include:`.
+ - If you specify no `Include:` then everything is an `Include:`.
+ - Each multiple `Source`: or `Exclude:` or `Include:` must be on separate lines.
+ - Every run of CodeLinker will re-link the source CSPROJ into the space between the XML comment placeholders.
+ - ALL code links inside these placeholders are refreshed every time. OK?
