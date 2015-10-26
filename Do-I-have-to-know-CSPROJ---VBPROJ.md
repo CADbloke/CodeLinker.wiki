@@ -11,3 +11,15 @@ Diffing the source and destination projects should give you an idea on how it we
     <!-- CodeLinker -->
     
     <!-- EndCodeLinker -->
+
+oh, you're still here.  
+ok  
+um  
+Don't be afraid to edit XML `.csproj` files. For instance, this works ...  
+
+    <Compile Include="$(Codez)\z.Libraries\diff-match-patch\DiffMatchPatch\**\*.cs">
+    <Link>Libs\%(RecursiveDir)%(Filename)%(Extension)</Link>
+    </Compile>
+
+...and will give you all the C# files from the source folder, and subfolders, as linked files in your destination project. `$(Codez)` is a Windows Environment Variable I use on my PCs. I also could have used `\*.*` at the end. This is one of those things Visual Studio might break on you, adding a file in the folder full of wildcard-linked files may break them out to separate entries. Or not. Depends on the wind.
+
