@@ -1,5 +1,3 @@
-###The Command Line...
-
 `CODELINKER /?`   
 `CODELINKER [Folder [/s]]`   
 `CODELINKER [[Source.csproj] Destination.csproj]`   
