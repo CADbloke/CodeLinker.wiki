@@ -13,7 +13,9 @@ Include: PathTo\FileToBeIncluded.cs     <== this is optional
 
 #iFAQa
 **i**n**F**requently **A**sked **Q**uestion **a**nswers  
+- does it work with VB? Yes. [Let me know](https://github.com/CADbloke/CodeLinker/issues) if it doesn't (or [fix it](https://github.com/CADbloke/CodeLinker/pulls) would be even better)
 - You can add more code or whatever to the destination project. If you (or Visual Studio) put it inside the "Link Zone" XML placeholders it *should* be moved outside them to a safe place in the next recycle. *Should*.
+- If you want to replace a file with the same name as the source project, manually add it as an `Exclude:` to the destination project (add it to the XML placeholder comment).
 - You will probably have to build your solution twice if a project is changed by a code-cloning process, mostly because of parallel builds and all that, the project was probably building while it was also being recycled. Expect that to be troublesome at times.
 - I don't check for duplicated things, especially from multiple source projects.  
 - If you don't specify a source in the placeholder it better be in the command line call.  
@@ -25,8 +27,8 @@ Include: PathTo\FileToBeIncluded.cs     <== this is optional
 - It doesn't re-link Project references, or any references at all. It doesn't touch `<PropertyGroup>`s except when it makes the initial copy when creating a new project.
 - This is a version 0.0.0.1 - use it at your own risk. It may eat your kittens. I don't think it will but I've been wrong before. See the Refund Policy below for more details.
 - It does **not** write to any source projects, ever. It won't break them.
-- does it work with VB? Yes. [Let me know](https://github.com/CADbloke/CodeLinker/issues) if it doesn't (or [fix it](https://github.com/CADbloke/CodeLinker/pulls) would be even better)
 - refactoring code with `#if` compiler directives can be tricky if you have any projects unloaded - some may get ignored.
 - sometimes ReSharper got cranky when I renamed things, it wanted me to build the Solution before it would play.
 - if you edit a source code file in *any* project it is recycled to, you edit it **everywhere** - they are all linked to the **one** file in the **original** source.
 - Can you Recycle an already recycled Project? Yes. It should work.
+- If you add all your Linked projects under a single root folder in the Solution then you can load and unload them all at once (right-click the solution folder in the Solution Explorer for that command). This is handy of you have a lot of them and are sick of waiting for them to build. The project files will still be updated when appropriate but be aware that any refactorings that only those projects see may be missed since the code may be considered "dead" and ignored.
