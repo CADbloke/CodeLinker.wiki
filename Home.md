@@ -3,7 +3,7 @@ Welcome to the CodeLinker wiki!
 Please do [let me know](https://github.com/CADbloke/CodeLinker/issues) if this doesn't make sense, breaks or just does odd things
 
 #Code Linker 
-##Recycles Source code between CSPROJ files
+###Recycles Source code between `CSPROJ`/`VBPROJ` files
 
 **Wait, no I don't.** Code Linker creates links in the destination `.csproj` project file to the code files in the source `.csproj`, automating the process of [adding existing files as-a-link](https://msdn.microsoft.com/en-us/library/windows/apps/jj714082(v=vs.105).aspx) into the destination project. The files are added as relative paths (back to the original) if they are already relative links out. If they were originally absolute paths then that is preserved.  If they already have a link I'll try not to break it.
  
@@ -15,6 +15,8 @@ There's a [page on the GUI app](https://github.com/CADbloke/CodeLinker/wiki/Usin
 
 Use it to create your Linked Projects. The command line app keeps them up-to-date.
 
-There is a log file called *CodeLinkerLog.txt* saved in the same folder as the executable. If you use this as a *pre/post-build process* The Visual Studio output window will have some summary information but the details will be in the log file. Good luck finding anything in the output window anyway.   
+There is a log file called *CodeLinkerLog.txt* saved in the same folder as the executable. If you use this as a *pre/post-build process* The Visual Studio output window will have some summary information but the details will be in the log file. Good luck finding anything in the output window anyway.    
 
-More instructions coming soon. Your [feedback](https://github.com/CADbloke/CodeLinker/issues) would be more than welcome.
+Anywhere this mentions `CSPROJ` you can substitute `VBPROJ`. It work for VB too.
+
+Want more instructions? Your [feedback](https://github.com/CADbloke/CodeLinker/issues) would be more than welcome. What do you need to know?
