@@ -1,6 +1,15 @@
 ####Terminology
 - **Recycle** - the process of linking or re-linking the source project into the destination project. It was one of the early names for this, I think the concept works so I keep using it, for now.
-- **Link Zone** - the XML placecholders in a destination project and everything in between.
+- **Link Zone** - the XML placecholders in a destination project and everything in between. This bit...
+```xml
+<!-- CodeLinker
+Source: PathTo\NameOfProject.csproj     <== this is optional
+Exclude: PathTo\FileToBeExcluded.cs     <== this is optional
+Include: PathTo\FileToBeIncluded.cs     <== this is optional
+-->
+
+<!-- EndCodeLinker -->
+````
 
 #iFAQa
 **i**n**F**requently **A**sked **Q**uestion **a**nswers  
