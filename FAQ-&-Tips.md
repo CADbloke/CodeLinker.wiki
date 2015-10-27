@@ -14,6 +14,7 @@ Include: PathTo\FileToBeIncluded.cs     <== this is optional
 #iFAQa
 **i**n**F**requently **A**sked **Q**uestion **a**nswers  
 - Does it work with VB? Yes. [Let me know](https://github.com/CADbloke/CodeLinker/issues) if it doesn't (or [fix it](https://github.com/CADbloke/CodeLinker/pulls) would be even better).
+- Does it work on projects that are on different disks? Yes, it should. It rescues anything it finds in the Link Zone that it thinks shouldn't be there. It then drops anything from the source project's folder before saving the Destination project.
 - Will I need to hand-edit a `csproj` / `vbproj` file? Probably [but it won't kill you.](https://github.com/CADbloke/CodeLinker/wiki/Do-I-have-to-know-CSPROJ---VBPROJ)
 - You can add more code or whatever to the destination project. If you (or Visual Studio) put it inside the "Link Zone" XML placeholders it *should* be moved outside them to a safe place in the next recycle. *Should*.
 - If you want to replace a file with the same name as the source project, manually add it as an `Exclude:` to the destination project (add it to the XML placeholder comment).
