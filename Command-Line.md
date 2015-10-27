@@ -72,4 +72,14 @@ Include: PathTo\FileToBeIncluded.cs     <== this is optional
  - If you specify no `Include:` then everything is an `Include:`.
  - Each multiple `Source`: or `Exclude:` or `Include:` must be on separate lines.
  - Every run of CodeLinker will re-link the source CSPROJ into the space between the XML comment placeholders.
- - ALL code links inside these placeholders are refreshed every time. OK?
+ - ALL code links inside these placeholders are refreshed every time. OK?   
+
+###Examples
+`CODELINKER . /s`   
+Refreshes *all* links *all* the projects in the current folder where CodeLinker.exe is, and all the subfolders. It looks in the destination projects for its source and logs an error if it can't find it.   
+
+`CODELINKER new Folder\MySourceFolder\MySource.csproj ..\MyDestinationFolder /noconfirm`   
+Creates a new linked destination project in the folder `MyDestinationFolder` which is on the same level in the folder tree as the current folder (relative paths can be tricky). The destination folder must exist - it won't be created. The source project is added to the ["Link Zone"](https://github.com/CADbloke/CodeLinker/wiki/FAQ-&-Tips#terminology) placeholder. `/noconfirm` means that it will not ask you to confirm overwriting any existing files so be careful. This switch is mainly for use in `.bat` files.   
+
+`CODELINKER strip ..\MyDestinationFolder`   
+Same folder as the previous example but it will strip all the code includes from a project you copied there using Windows Explorer etc. It will add the ["Link Zone"](https://github.com/CADbloke/CodeLinker/wiki/FAQ-&-Tips#terminology) placeholders if they don't already exist. Notice there is no `/s` switch so it won't recurse into subfolders in this example.
