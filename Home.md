@@ -11,7 +11,7 @@ See the the pages on the right for more detailed info.
 
 There's a [page on the GUI app](https://github.com/CADbloke/CodeLinker/wiki/Using-the-GUI-App) and one for the [Command line app](https://github.com/CADbloke/CodeLinker/wiki/Command-Line). The GUI app looks like...    
 
-![](https://raw.githubusercontent.com/wiki/CADbloke/CodeLinker/images/CodeLinkerGUI01.png)    
+![](https://raw.githubusercontent.com/wiki/CADbloke/CodeLinker/images/CodeLinkerGUI01.png)(https://raw.githubusercontent.com/wiki/CADbloke/CodeLinker/images/CodeLinkerGUI01.png)     
 
 Use it to create your Linked Projects. The command line app keeps them up-to-date.
 
