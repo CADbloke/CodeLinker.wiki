@@ -1,6 +1,8 @@
 ![](images/CodeLinkerGUI01.png)    
 And with some markup explaining a few things    
 ![](images/CodeLinkerGUI02.png)
+####This app creates new linked projects.    
+#####Too keep them up-to-date use the [command line app](https://github.com/CADbloke/CodeLinker/wiki/Command-Line)
 
 #####You can use the folder browser buttons or drag-drop from Windows Explorer...
 - use the [X] at top-right to close the app. There is no other Exit button.
