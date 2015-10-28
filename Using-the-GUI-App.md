@@ -1,6 +1,6 @@
-![](images/CodeLinkerGUI01.png)    
+![](images/CodeLinkerGUI01.png)(images/CodeLinkerGUI01.png)   
 And with some markup explaining a few things    
-![](images/CodeLinkerGUI02.png)
+![](images/CodeLinkerGUI02.png)(images/CodeLinkerGUI02.png)
 ####This app creates new linked projects.    
 #####Too keep them up-to-date use the [command line app](https://github.com/CADbloke/CodeLinker/wiki/Command-Line)
 
