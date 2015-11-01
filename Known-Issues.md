@@ -1,5 +1,8 @@
 I encourage you to mess around with a clone of this project, it uses itself in a few different ways so it is a good example of itself. Try renaming a few things, adding new projects etc and see what happens. I promise you nobody will die.
 
+###[Current Issues](https://github.com/CADbloke/CodeLinker/issues)
+Check the current Issue tracker queue, I'm not going to duplicate that here.
+
 ###Project References
 When you create a new project using the GUI it keeps all the old references from the source project. You may need to change them if you are changing the platform, 3rd party libraries etc.
 
