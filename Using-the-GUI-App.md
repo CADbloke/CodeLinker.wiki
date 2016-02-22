@@ -8,7 +8,7 @@ And with some markup explaining a few things. The window above is the latest one
 - use the [X] at top-right to close the app. There is no other Exit button.
 - Drop Source Folders / Project Files from Windows Explorer into the gridview or the Source Folder TextBox at the top. It will iterate through all the child folders looking for projects to link.Every time you do this it will add all the projects from that folder tree if they aren't already there.
 - Drop a Destination Folder into the Destination Folder Textbox at the top. Last one wins.
-- You can create the Destination folder in the Folder Browser or in Windows Exploder and drag it in. This [~~doesn't~~ does create the folder automatically if yit didn't already exist](https://github.com/CADbloke/CodeLinker/issues/6). 
+- You can create the Destination folder in the Folder Browser or in Windows Exploder and drag it in. This [~~doesn't~~ does create the folder automatically if it didn't already exist](https://github.com/CADbloke/CodeLinker/issues/6). 
 - You can edit names of all the things in the GridView cells.
  - obviously the source has to exist but you can change the destination name(s)
  - Um, I think it won't create new folders other than the one in the destination text box. Let me know (or pull-request & fix it) if that hurts. :no_good: 
