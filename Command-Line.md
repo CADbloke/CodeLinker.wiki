@@ -7,22 +7,13 @@
 `CODELINKER strip [Destination.csproj]`   
 `CODELINKER ... /noconfirm`   
 
-```  
-/?           This help text.
-
-/noconfirm   Switch. Don't ask about overwrites etc. Use in batch jobs.
-
+```
 Folder   Links the source(s) into all CSPROJ files in the folder
          This is the destination folder that has Linked projects.
          The Destination projects need to have the source in their placeholder.
-
-/s       Also iterates all subfolders. You just forgot this, right?
-         use . for the current folder, add /s for all subfolders.
-
 Source.csproj        optional Path to the CSPROJ with the source to be Linked.
                      if only 1 CSPROJ is specified then it is the Destination.
                      This source overrides all sources in the Destination.
-
 Destination.csproj   Path to the existing Destination project.
 
 new      Copies the Source to the Destination path and strips the contents.
@@ -30,9 +21,8 @@ new      Copies the Source to the Destination path and strips the contents.
          For Folders it copies all Projects to the same destination Folder.
 
 Source Solution Root  (optional)
-         The root of the solution containing the projects to LinkCodez.
+         The root of the solution containing the projects to Link.
          Default is the current directory. Current? Depends - see the Wiki.
-
 Destination Solution Folder.
          The Folder Name for the Linked project(s).
          If only one Folder is specifed then it is the destination folder.
@@ -42,17 +32,24 @@ strip    Creates Linked projects from ALL existing CSPROJ in the folder.
          usage: manually copy an existing CSPROJ(s). Strip it. Add a Source.
          This is like "new" but doesn't copy anything.
          Fix References, build settings etc. Build it. Rejoice.
-```
 
+/?       This help text.
+/noconfirm   Switch. Don't ask about overwrites etc. Use in batch jobs.
+             Only affects jobs when you create a new file.
+/s       Switch. Iterate all subfolders. You just forgot this, right?
+         You can use . for the current folder, add /s for all subfolders.
+/stfu        Switch. Don't write log to the command line or Visual Studio.
+             This will still write any exception summaries but not the gory details.
+```
  - Wrap paths with spaces in double quotes.
  - Paths can (should!) be relative.
  - Source.csproj is optional,
    in which case you need to have the source project in the placeholder.
    So if you specify one CSPROJ file here it is the destination.
 
-**The Destination CSPROJ file needs this XML comment placeholder...**
 
-```xml
+The Destination CSPROJ file needs this XML comment placeholder...
+```
 <!-- CodeLinker
 Source: PathTo\NameOfProject.csproj     <== this is optional
 Exclude: PathTo\FileToBeExcluded.cs     <== this is optional
@@ -60,19 +57,18 @@ Include: PathTo\FileToBeIncluded.cs     <== this is optional
 -->
 
 <!-- EndCodeLinker -->
-````
- - `new` and `strip` creates this XML placeholder for you.
- - You may specify multiple `Source:` projects. No wildcards.
- - I don't check for duplicates of you have multiple `Source`.
- - If you don't specify a `Source` in the command call it better be in the destination `CSPROJ`.
- - You may specify multiple `Exclude`: &/or `Include:` items.
+```
+ - "new" and "strip" creates this for you.
+ - You may specify multiple Source: projects. No wildcards.
+ - If you don't specify a source in the command call it better be there.
+ - You may specify multiple Exclude: &/or Include: items.
  - File name or path. Wildcards are OK.
- - `Exclude:` or `Include:` are a simple string wildcard match. `*` & `?` are ok.
- - `Exclude:` overrides Any `Include:`.
- - If you specify no `Include:` then everything is an `Include:`.
- - Each multiple `Source`: or `Exclude:` or `Include:` must be on separate lines.
- - Every run of CodeLinker will re-link the source CSPROJ into the space between the XML comment placeholders.
- - ALL code links inside these placeholders are refreshed every time. OK?   
+ - In/Exclusions are a simple String wildcard match.
+ - Exclusions override Any Inclusions.
+ - If you specify no Inclusions then everything is an Inclusion.
+ - Multiple Source: or Exclude: or Include: must be on separate lines.
+ - Every Code ProjectLinker will re-Link the source CSPROJ into the space between the XML comment placeholders.
+ - ALL code links inside these placeholders are refreshed every time. OK?
 
 ###Examples
 `CODELINKER . /s`   
