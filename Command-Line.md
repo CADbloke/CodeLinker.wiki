@@ -19,7 +19,9 @@ Destination.csproj   Path to the existing Destination project.
 new      Copies the Source to the Destination path and strips the contents.
          Creates new project file(s) with a placeholder + Source.
          For Folders it copies all Projects to the same destination Folder.
-
+         
+/nosub   Don't create SubFolders for all new Projects.
+         
 Source Solution Root  (optional)
          The root of the solution containing the projects to Link.
          Default is the current directory. Current? Depends - see the Wiki.
@@ -75,7 +77,7 @@ Include: PathTo\FileToBeIncluded.cs     <== this is optional
 Refreshes *all* links *all* the projects in the current folder where CodeLinker.exe is, and all the subfolders. It looks in the destination projects for its source and logs an error if it can't find it.   
 
 `CODELINKER new Folder\MySourceFolder\MySource.csproj ..\MyDestinationFolder /noconfirm`   
-Creates a new linked destination project in the folder `MyDestinationFolder` which is on the same level in the folder tree as the current folder (relative paths can be tricky). The destination folder must exist - it won't be created. The source project is added to the ["Link Zone"](https://github.com/CADbloke/CodeLinker/wiki/FAQ-&-Tips#terminology) placeholder. `/noconfirm` means that it will not ask you to confirm overwriting any existing files so be careful. This switch is mainly for use in `.bat` files.   
+Creates a new linked destination project in the folder `MyDestinationFolder` which is on the same level in the folder tree as the current folder (relative paths can be tricky). The destination folde rwill be created if it doesn't already exist. The source project is added to the ["Link Zone"](https://github.com/CADbloke/CodeLinker/wiki/FAQ-&-Tips#terminology) placeholder. `/noconfirm` means that it will not ask you to confirm overwriting any existing files so be careful. This switch is mainly for use in `.bat` files. Note that you didn't specify `/nosub` so each new Project will be in its own folder in the destination path.   
 
 `CODELINKER strip ..\MyDestinationFolder`   
 Same folder as the previous example but it will strip all the code includes from a project you copied there using Windows Explorer etc. It will add the ["Link Zone"](https://github.com/CADbloke/CodeLinker/wiki/FAQ-&-Tips#terminology) placeholders if they don't already exist. Notice there is no `/s` switch so it won't recurse into subfolders in this example.
