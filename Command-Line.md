@@ -46,7 +46,7 @@ strip    Creates Linked projects from ALL existing CSPROJ in the folder.
 /abs         Switch. Write absolute paths instead of relative paths in the Destination.
              Default is to write relative paths.
 /prefix:xxx  Add a folder prefix to all the link paths in the Destination.
-             Default is no prefix. space after the colon. Use quotes if the path has spaces.
+             Default is no prefix. NO space after the colon. Use quotes if the path has spaces.
 ```
  - Wrap paths with spaces in double quotes.
  - Paths can (should!) be relative.
