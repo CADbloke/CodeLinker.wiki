@@ -44,6 +44,8 @@ strip    Creates Linked projects from ALL existing CSPROJ in the folder.
              This will still write any exception summaries but not the gory details.
 /abs         Switch. Write absolute paths instead of relative paths in the Destination.
              Default is to write relative paths.
+/prefix:xxx  Add a folder prefix to all the link paths in the Destination.
+             Default is no prefix. space after the colon. Use quotes if the path has spaces.
 ```
  - Wrap paths with spaces in double quotes.
  - Paths can (should!) be relative.
