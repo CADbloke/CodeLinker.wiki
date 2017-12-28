@@ -6,6 +6,7 @@
 `CODELINKER strip [Destination Folder [/s]]`   
 `CODELINKER strip [Destination.csproj]`   
 `CODELINKER ... /noconfirm`   
+`CODELINKER Source.csproj Destination.csproj /abs /prefix:"In This Folder"`   
 
 ```
 Folder   Links the source(s) into all CSPROJ files in the folder
@@ -59,6 +60,9 @@ The Destination CSPROJ file needs this XML comment placeholder...
 <!-- CodeLinker
 Source: PathTo\NameOfProject.csproj     <== this is optional
 Exclude: PathTo\FileToBeExcluded.cs     <== this is optional
+```
+Ummm, the exclude thing doesn't actually work yet. Sorry.
+```
 Include: PathTo\FileToBeIncluded.cs     <== this is optional
 -->
 
