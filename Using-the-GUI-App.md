@@ -5,6 +5,8 @@ And with some markup explaining a few things. The window above is the latest one
 ### To keep them up-to-date use the [command line app](https://github.com/CADbloke/CodeLinker/wiki/Command-Line)
 
 #### You can use the folder browser buttons or drag-drop from Windows Explorer...
+- Not shown: the checkbox for "Use Relative Paths" toggles between relative and absolute paths in the destination Project.
+- Not Shown: you can add a folder prefix to the links so all that code is under that folder in the destination project.
 - use the [X] at top-right to close the app. There is no other Exit button.
 - Drop Source Folders / Project Files from Windows Explorer into the gridview or the Source Folder TextBox at the top. It will iterate through all the child folders looking for projects to link.Every time you do this it will add all the projects from that folder tree if they aren't already there.
 - Drop a Destination Folder into the Destination Folder Textbox at the top. Last one wins.
