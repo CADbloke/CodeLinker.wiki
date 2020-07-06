@@ -1,9 +1,12 @@
-Welcome to the CodeLinker wiki!
+# YeahNah, see https://github.com/CADbloke/CodeLinker/blob/master/CodeLinker2/Help.cs
+
+v1 was way too confusing, even for me.
 
 Please do [let me know](https://github.com/CADbloke/CodeLinker/issues) if this doesn't make sense, breaks or just does odd things
 
-#Code Linker 
-###Recycles Source code between `CSPROJ`/`VBPROJ` files
+## Deprecated
+###Code Linker 
+### ## Recycles Source code between `CSPROJ`/`VBPROJ` files
 
 *Wait, no I don't, not really*. **No code is copied.** Code Linker creates links in the destination `.csproj` project file to the code files in the source `.csproj`, automating the process of [adding existing files as-a-link](https://msdn.microsoft.com/en-us/library/windows/apps/jj714082(v=vs.105).aspx) into the destination project. The files are added as relative paths (back to the original) if they are already relative links out. If they were originally absolute paths then that is preserved.  
 
