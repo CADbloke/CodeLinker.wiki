@@ -1,3 +1,7 @@
+Yeah, don't. See https://github.com/CADbloke/CodeLinker/blob/master/CodeLinker2/Help.cs
+
+This old version was too confusing so...
+## Deprecated
 `CODELINKER /?`   
 `CODELINKER [Folder [/s]]`   
 `CODELINKER [[Source.csproj] Destination.csproj]`   
